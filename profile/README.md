@@ -4,14 +4,14 @@
 
 ## Open-Source MedusaJS v2 Plugins (`@hollowpoint` on npm · MIT)
 
-Eleven single-purpose MIT plugins extracted from real Shopify-to-Medusa builds — smoke-tested together on Medusa.js `2.19.0` and PostgreSQL 16. Browse live Admin screenshots and architecture notes at **[hollowpoint.io/medusa-plugins](https://hollowpoint.io/medusa-plugins)** and our **[12 Best MedusaJS v2 Plugins guide](https://hollowpoint.io/blog/best-medusajs-v2-plugins)**.
+Eleven single-purpose MIT plugins extracted from real Shopify-to-Medusa builds — smoke-tested together on Medusa.js `2.19.0` and PostgreSQL 16. Four (`Navigation`, `Media Library`, `GDPR`, `Automatic Collections`) were featured in Medusa's [December 2026 Integrations Roundup](https://medusajs.com/blog/integrations-dec-26). Browse live Admin screenshots and architecture notes at **[hollowpoint.io/medusa-plugins](https://hollowpoint.io/medusa-plugins)** and our **[12 Best MedusaJS v2 Plugins guide](https://hollowpoint.io/blog/best-medusajs-v2-plugins)**.
 
 | Plugin | Version | Capability | Install |
 |---|---:|---|---|
 | [Analytics & Reports](https://github.com/hollowpoint-io/medusa-plugin-analytics) | `0.3.0` | First-party events, funnel, SKU margin & 15×11 merchant reports | `npm i @hollowpoint/medusa-plugin-analytics` |
 | [Staff Permissions (RBAC)](https://github.com/hollowpoint-io/medusa-plugin-staff-permissions) | `0.2.0` | Server-enforced View/Manage Admin roles, audit log & CI route checker | `npm i @hollowpoint/medusa-plugin-staff-permissions` |
 | [URL Redirects & 404s](https://github.com/hollowpoint-io/medusa-plugin-redirects) | `0.2.0` | Bulk 301/302 CSV import, chain/loop stats, 404 triage & edge feed | `npm i @hollowpoint/medusa-plugin-redirects` |
-| [Navigation Menus](https://github.com/hollowpoint-io/medusa-plugin-navigation) | `0.3.0` | Header/Footer/Legal drag-and-drop trees, draft/publish & history | `npm i @hollowpoint/medusa-plugin-navigation` |
+| [Navigation Menus](https://github.com/hollowpoint-io/medusa-plugin-navigation) | `0.4.0` | Header/Footer/Legal drag-and-drop trees, draft/publish, history & badges | `npm i @hollowpoint/medusa-plugin-navigation` |
 | [Media Library](https://github.com/hollowpoint-io/medusa-plugin-media-library) | `0.2.0` | Browsable asset index with alt text & registry-only safe deletes | `npm i @hollowpoint/medusa-plugin-media-library` |
 | [Product Families](https://github.com/hollowpoint-io/medusa-plugin-product-families) | `0.2.0` | Shopify Combined Listings parity — sibling products & swatch API | `npm i @hollowpoint/medusa-plugin-product-families` |
 | [Automatic Collections](https://github.com/hollowpoint-io/medusa-plugin-automatic-collections) | `0.2.0` | Smart category rules with preview-hash apply & 15-min reconcile | `npm i @hollowpoint/medusa-plugin-automatic-collections` |
